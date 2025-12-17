@@ -1,0 +1,15 @@
+# COMMENT AJOUTER VOTRE LOGO SISC
+
+Pour remplacer le logo par défaut par votre propre image, suivez ces étapes simples :
+
+1. LOGO PRINCIPAL (Barre de navigation, fond blanc/clair)
+   - Préparez votre fichier image (PNG de préférence avec fond transparent).
+   - Renommez-le exactement : logo.png
+   - Glissez-le dans ce dossier "public".
+
+2. LOGO BLANC (Pied de page, fond bleu foncé)
+   - Préparez une version blanche ou claire de votre logo.
+   - Renommez-la exactement : logo-white.png
+   - Glissez-la dans ce dossier "public".
+
+Le site détectera automatiquement ces fichiers. S'ils sont absents, le logo vectoriel par défaut continuera de s'afficher.

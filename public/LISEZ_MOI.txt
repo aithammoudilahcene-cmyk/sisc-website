@@ -1,0 +1,29 @@
+C'est ici que vous devez déposer les fichiers statiques comme les images ou les logos de vos partenaires.
+
+1. LOGOS ET IMAGES DE FOND DES PARTENAIRES
+Déposez vos images directement dans ce dossier "public".
+
+Pour CARMAC :
+- Logo : "carmac_logo.png"
+- Fond : "carmac_bg.jpg"
+
+Pour FANTINI :
+- Logo : "fantini_logo.png"
+- Fond : "fantini_bg.jpg"
+
+Pour SCM :
+- Logo : "scm_logo.svg"
+- Fond : "scm_bg.jpg"
+
+Le site ira automatiquement chercher ces fichiers.
+
+Ne créez pas de sous-dossier "public" à l'intérieur de celui-ci. Vos images doivent être directement ici.
+
+2. VIDÉOS DES PARTENAIRES
+Pour ajouter une vidéo YouTube pour un partenaire, ouvrez le fichier `components/Partners.tsx`.
+Cherchez la ligne `videoUrl`.
+Vous pouvez coller n'importe quel lien YouTube, par exemple :
+- https://www.youtube.com/watch?v=xx_L-C-7pMc
+- https://youtu.be/xx_L-C-7pMc
+
+Le site s'occupe de la convertir automatiquement pour qu'elle s'affiche correctement.
